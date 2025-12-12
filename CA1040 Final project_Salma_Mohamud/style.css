@@ -1,0 +1,74 @@
+body {
+   font-family: Arial, sans-serif;
+   background-color: white;
+   color: black;
+   margin: 0;
+   padding: 0;
+}
+
+header {
+   background-color: red;
+   color: white;
+   padding: 15px;
+}
+
+header h1 {
+   margin: 0;
+}
+
+nav a {
+   display: inline-block;
+   margin-right: 10px;
+   padding: 5px 8px;
+   background-color: white;
+   color: red;
+   border: 1px solid red;
+   font-size: 14px;
+}
+
+nav a:hover {
+   background-color: red;
+   color: white;
+}
+
+main {
+   padding: 15px;
+   margin: 10px;
+   border: 1px solid black;
+   background-color: white;
+}
+
+table {
+   border-collapse: collapse;
+   width: 100%;
+   margin-top: 10px;
+}
+
+th, td {
+   border: 1px solid black;
+   padding: 6px;
+   text-align: left;
+}
+
+th {
+   background-color: red;
+   color: white;
+}
+
+img {
+   max-width: 100%;
+   height: auto;
+}
+
+footer {
+   text-align: center;
+   padding: 10px;
+   background-color: red;
+   color: white;
+   margin-top: 20px;
+}
+
+#triviaResult {
+   margin-top: 10px;
+   font-weight: bold;
+}

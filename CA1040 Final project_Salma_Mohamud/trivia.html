@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>Arsenal Fan Site - Trivia</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+      <h1>Arsenal Fan Club</h1>
+      <nav>
+         <a href="index.html">Home</a>
+         <a href="squad.html">Squad</a>
+         <a href="history.html">History</a>
+         <a href="highlights.html">Highlights</a>
+         <a href="news.html">News</a>
+         <a href="trivia.html">Trivia</a>
+      </nav>
+   </header>
+
+   <main>
+
+      <h2>Arsenal Trivia Game</h2>
+      <p>Test your knowledge</p>
+
+      <img src="images/arsenalbadge.png" 
+           alt="Arsenal badge"
+           style="width:150px; display:block; margin: 10px auto 20px auto;">
+
+      <form id="triviaForm">
+
+         <label for="q1">1. Which color is mainly used in the Arsenal home kit?</label>
+         <select id="q1" name="q1">
+            <option value="">-- choose --</option>
+            <option value="red">Red</option>
+            <option value="blue">Blue</option>
+            <option value="green">Green</option>
+         </select>
+
+         <label for="q2">2. Where does Arsenal play home games?</label>
+         <select id="q2" name="q2">
+            <option value="">-- choose --</option>
+            <option value="oldtrafford">Old Trafford</option>
+            <option value="anfield">Anfield</option>
+            <option value="emirates">Emirates Stadium</option>
+         </select>
+
+         <label for="q3">3. How many Community Shields has Arsenal won?</label>
+         <select id="q3" name="q3">
+            <option value="">-- choose --</option>
+            <option value="22">22</option>
+            <option value="17">17</option>
+            <option value="18">18</option>
+         </select>
+
+         <br><br>
+         <button type="button" onclick="checkTrivia()">Check Answers</button>
+      </form>
+
+      <p id="triviaResult"></p>
+   </main>
+
+
+   <script src="trivia.js"></script>
+</body>
+</html>
